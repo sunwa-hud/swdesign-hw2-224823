@@ -3,7 +3,7 @@ import os
 
 app = Flask(__name__)
 
-VERSION = os.getenv("VERSION", "0.1.0")
+VERSION = os.getenv("VERSION", "0.2.0")
 SHOW_FLOOR = os.getenv("SHOW_FLOOR", "false").lower() == "true"
 
 @app.get("/health")
